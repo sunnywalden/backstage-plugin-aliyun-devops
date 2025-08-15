@@ -1,0 +1,167 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Build outputs
+dist/
+dist-types/
+lib/
+lib-types/
+build/
+*.tgz
+
+# TypeScript
+*.tsbuildinfo
+typings/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+*.lcov
+.nyc_output/
+
+# Test artifacts
+test-results/
+test-output/
+junit.xml
+jest_0/
+
+# Cache directories
+.cache/
+.parcel-cache/
+.eslintcache
+.prettiercache
+.stylelintcache
+.npm
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+!.env.example
+
+# Yarn
+.yarn-integrity
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Optional REPL history
+.node_repl_history
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files and directories
+tmp/
+temp/
+.tmp/
+.temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+
+# Backstage specific
+config/local.yaml
+config/local.yml
+
+# Storybook
+.out
+.storybook-out
+storybook-static
+
+# Next.js
+.next
+
+# Nuxt.js
+.nuxt
+
+# Gatsby
+public
+
+# Local development certificates
+*.pem
+*.key
+*.crt
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# VSCode extension testing
+.vscode-test
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Bower (legacy)
+bower_components
+
+# Grunt (legacy)
+.grunt
+
+# Lock files (uncomment if you want to ignore them)
+# package-lock.json
+# yarn.lock
+
+# Keep important files
+!.gitkeep
+!.env.example
